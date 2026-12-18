@@ -8,23 +8,21 @@
 <title>Vanya Hasya — Beauty, Sport & Lifestyle Content Creator</title>
 <meta name="description" content="Portfolio Vanya Hasya: beauty, sport (pilates) & lifestyle content creator. Brand Ambassador Chierra Beauty. Lihat karya, brand yang pernah diajak kerja sama, dan rate card terbaru.">
 
-<!-- GANTI url di bawah setelah situs Netlify-nya jadi -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vanya Hasya">
 <meta property="og:title" content="Vanya Hasya — Beauty, Sport & Lifestyle Content Creator">
 <meta property="og:description" content="Beauty, pilates, travel & lifestyle content. Lihat portfolio dan rate card terbaru.">
 <meta property="og:url" content="https://vanyahasya.netlify.app/">
 <meta property="og:image" content="https://vanyahasya.netlify.app/foto/og-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Great+Vibes&family=Poppins:wght@400;500;600&display=swap">
 <style>
-/* Konsep: "dreamy pink collage" — kartu-kartu bersudut bulat di atas latar pink,
-   hero gradasi pink-peach dengan bingkai mutiara, kamera retro, bunga lily;
-   section "get to know me" dengan kamera digital pink; surat + amplop + segel lilin
-   di atas pemandangan bukit hijau & bunga pink. Aksen hijau sage tetap ada. */
+
 :root{
   --page:#f9d8e3; --blush:#fff0f5; --card:#fffafc; --cream:#fffaf3;
   --pink:#f4a6c4; --hot:#e0528e; --rose:#c63f80; --deep:#9b2a5b;
@@ -535,8 +533,6 @@ img{max-width:100%}
 <script>
 /* =====================================================================
    SEMUA ISI WEB ADA DI SINI (diedit oleh developer).
-   Rate card TIDAK diedit di sini, tapi lewat Google Sheet milik Vanya
-   (lihat SITE.rateCard.Url & README.md).
    ===================================================================== */
 const SITE = {
   name: "Vanya Hasya",
@@ -562,7 +558,7 @@ const SITE = {
   about: {
     titleTop: "Get to",
     titleScript: "know me",
-    photos: ["foto/about-2.jpg", "foto/about-1.jpg"],   /* [0] = layar kamera pink, [1] = polaroid kecil */
+    photos: ["foto/about-2.jpg", "foto/about-1.jpg"],   
     paragraphs: [
       "I'm Vanya Hasya, a content creator and digital storyteller from Indonesia. My world revolves around skincare, makeup, and self-care, together with the active side of me that loves hot mat pilates, pilates, and staying fit.",
       "Before content creation, I grew my confidence on stage and in front of the camera through Wajah Pesona Indonesia 2021, ICON Pesona Indonesia 2021–2022, and as Duta Kosmetik. Off camera, you'll usually find me travelling or diving somewhere blue."
@@ -585,7 +581,6 @@ const SITE = {
     { icon: "heart", year: "Now", title: "Brand Ambassador Chierra Beauty", text: "@chierrabeauty", now: true }
   ],
 
-  /* Video: taruh file .mp4 di folder video/. "poster" opsional (gambar sampul). */
   videos: [
     { title: "Grand Opening", label: "Beauty brand", video: "video/grand-opening.mp4", tags: [""], note: "Konten Grand Opening Store." },
     { title: "Pilates session", label: "Sport", video: "video/pilates-1.mp4", tags: ["Hot mat pilates"], note: "Konten olahraga & wellness." },
@@ -594,7 +589,6 @@ const SITE = {
     { title: "Freedive", label: "Travel", video: "video/diving-1.mp4", tags: [ "Diving"], note: "Konten freedive." }
   ],
 
-  /* Foto: taruh di folder foto/. cat = kategori filter. */
   photos: [
     { title: "Everyday glam", cat: "Beauty", photo: "foto/everyday-glam.jpg", ratio: "1/1", note: "Soft everyday makeup look." },
     { title: "Garden escape", cat: "Travel", photo: "foto/travel-garden.jpg", ratio: "1/1", note: "Travel & lifestyle moment." },
@@ -615,7 +609,6 @@ const SITE = {
     note: "Berdasarkan insight akun Instagram & TikTok."
   },
 
-  /* Brand: "logo" opsional, taruh file di folder brand/ (png transparan paling bagus). */
   ambassadorOf: { name: "Chierra Beauty", handle: "@chierrabeauty", url: "https://instagram.com/chierrabeauty", logo: "brand/chierra.png", role: "Brand Ambassador · Now" },
   brands: [
     { name: "Jejuby", logo: "brand/jejuby.png" },
@@ -623,7 +616,6 @@ const SITE = {
     { name: "Chagee", logo: "brand/chagee.png" }
   ],
 
-  /* Surat "How we collab" (di atas amplop) */
   process: {
     titleTop: "How we",
     titleScript: "collab",
